@@ -1,3 +1,6 @@
 [submodule "SD"]
 	path = SD
 	url = https://github.com/MostafaMoradiSe/SD.git
+[submodule "HR"]
+	path = HR
+	url = https://github.com/MostafaMoradiSe/HR.git
